@@ -2,6 +2,14 @@
 
 Painter plug-in for capturing a two-axis environment turntable without moving the camera.
 
+## Get it on Gumroad
+
+Capture consistent look-development references from inside Substance 3D Painter. EnvTiltX runs a 72-step Y rotation followed by a 72-step X-axis tilt, keeping the camera fixed throughout.
+
+**You can buy EnvTiltX on my [Gumroad](https://gumroad.com/).**
+
+The download includes the Painter plug-in, the 72 pre-rotated EXR environment maps needed for the X-axis pass, and installation instructions. The maps take roughly 286 MB on disk; check the compatibility and setup notes below before installing.
+
 ## What it does
 
 - Rotates the active environment through 72 positions around Painter's native Y rotation.
@@ -19,7 +27,7 @@ The X rotation is implemented by switching between precomputed environment maps 
 2. In Painter, choose **Python → Reload Plugins Folder**, then **Python → EnvTiltX**.
 3. Choose an output folder in the panel, set the delay, and click **Iniciar Y → X**.
 
-The 72 EXR maps are 2K and use roughly 286 MB on disk. They were generated from Painter's bundled `Soft 1LowContrastFront 2Backs.exr` environment.
+The 72 EXR maps are 2K and were generated from Painter's bundled `Soft 1LowContrastFront 2Backs.exr` environment.
 
 ## Compatibility
 
